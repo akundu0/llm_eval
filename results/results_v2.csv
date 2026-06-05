@@ -1,0 +1,266 @@
+timestamp,prompt_variant,request,task_plan,clarity,completeness,actionability,overall,reasoning
+2026-06-05T09:53:11.195590,v2,Schedule a team meeting for next week to discuss Q3 planning,"**Goal:** Schedule a team meeting for the current week to discuss Q3 planning.
+
+**Prerequisites:**
+- Obtain the executive's schedule for next week to determine available time slots.
+- Confirm the dates of Q3 (July-September) to ensure the meeting is on track for planning purposes.
+- Determine the preferred time of day and day of the week for the meeting.
+
+**Task Steps:**
+
+1. **Obtain the executive's schedule for next week**: Reach out to the executive's calendar manager or directly to the executive to gather their availability for next week. [simple]
+2. **Determine the preferred date and time for the meeting**: Consider the executive's availability, team members' schedules, and potential conflicts to select a suitable date and time. [medium]
+3. **Invite team members to the meeting**: Send out an email invitation to the team members, including the meeting date, time, and any necessary details. [simple]
+4. **Set up meeting room and audio conferencing (if necessary)**: Arrange for a suitable meeting room and confirm any necessary audio conferencing equipment. [medium]
+5. **Confirm the meeting agenda**: Work with the executive to draft a meeting agenda that includes discussion topics, key takeaways, and action items related to Q3 planning. [medium]
+6. **Send a reminder to the team**: A day before the meeting, send a reminder to the team with any last-minute details or updates. [simple]
+7. **Follow up on meeting minutes and action items**: After the meeting, ensure that meeting minutes are distributed, and action items are assigned and tracked. [medium]
+
+**Complexity flag:** Overall complexity of this task plan is [medium] due to the need to coordinate the executive's schedule, team members' schedules, and potential conflicts.",5,5,4,5,"This task plan is comprehensive and well-structured, covering all necessary steps to schedule a team meeting for next week. While some steps may benefit from additional specificity, the overall quality and coherence of the plan are high."
+2026-06-05T09:53:23.051104,v2,Book a flight and hotel for my trip to San Francisco on June 15th,"**Goal**: Book a round-trip flight and a hotel room in San Francisco for a one-night stay starting on June 15th.
+
+**Prerequisites**:
+- Travel dates: June 15th - June 16th (one-night stay)
+- Traveler name and contact information (email and phone number)
+- Budget for flight and accommodation (approximate or specific amount)
+- Flight route (origin and destination)
+- Preferred accommodation options (budget, hotel chain, or specific hotel)
+
+**Task Steps**:
+
+1. **Verify flight options** [medium]
+- Use online travel agents (OTAs) such as Expedia, Kayak, or Skyscanner to find round-trip flights from [origin city] to San Francisco on June 15th.
+- Compare prices and flight schedules to select the best option.
+2. **Book the flight** [complex]
+- Use the OTA to book the selected flight, ensuring it meets all requirements (e.g., dates, time, route).
+- Verify the passenger names and contact information are correct before completing the booking.
+3. **Book accommodation** [complex]
+- Use online booking platforms such as Booking.com, Hotels.com, or Airbnb to find and book a hotel room in San Francisco for one night (June 15th).
+- Filter options based on budget, hotel chain, or specific hotel preferences.
+- Verify the accommodation details (room type, check-in and check-out dates, total cost) before completing the booking.
+4. **Notify and confirm** [simple]
+- Send a confirmation email to the client with flight and accommodation details, including booking references and contact information for any changes or cancellations.
+- Request the client to review and confirm the booking details if necessary.
+
+Please note that you may need to adapt the task steps to specific airline, hotel, or OTA requirements. Additionally, you should stay up-to-date with any travel restrictions or recommendations before booking travel arrangements.",4,5,4,4,"The task plan thoroughly outlines the steps to book a flight and hotel, but some steps still require specific actions to be taken by the assistant, such as choosing online travel agents and comparing prices."
+2026-06-05T09:53:34.310928,v2,Send a follow-up email to the investors I met at last week's conference,"1. Goal: Send a follow-up email to the investors met at last week's conference to thank them for their time and explore further potential collaboration.
+
+2. Prerequisites: 
+- List of investors' contact details (email addresses and names)
+- Recap of any conversations or discussions had with each investor at the conference
+- Any relevant materials or documents discussed at the conference (if needed in the email)
+
+3. Task Steps:
+1. Review attendees' database to identify investors met at the conference. [simple]
+2. Send a follow-up email to each investor with a personalized greeting, expressing gratitude for their time and interest in our company. [medium]
+3. Include any relevant follow-up information, such as an upcoming event, a recent development in the company, or a requested meeting. [medium]
+4. Proofread and verify email addresses before sending. [simple]
+5. If specified, also send a reminder about a document mentioned in the follow-up email that was sent last week. [medium]
+
+4. Complexity flag:
+- Task 1: [simple]
+- Task 2: [medium]
+- Task 3: [medium]
+- Task 4: [simple]
+- Task 5: [medium]",5,5,4,4,"The task plan clearly outlines necessary steps and prerequisites to send a follow-up email, but some steps lack specificity which hinders actionability."
+2026-06-05T09:53:45.643199,v2,Research three potential vendors for our new office furniture and compare prices,"**Goal**: Compare prices of three potential vendors for our new office furniture.
+
+**Prerequisites**:
+- Identify a budget for the new office furniture.
+- Determine the specific furniture needs and requirements for our office.
+
+**Task Steps:**
+
+1. **Simple**: Make a list of three potential vendors that specialize in office furniture. 
+	* Contact local business associations for referrals or recommendations.
+2. **Medium**: Gather specifications and product information from the three selected vendors. 
+	* Visit their websites to review their product offerings, prices, and quality.
+	* Create a spreadsheet with columns for vendor name, product name, price, and features.
+3. **Complex**: Contact the three vendors via phone or email to inquire about prices, lead times, and installation services.
+	* Provide detailed information about our office furniture requirements to vendors.
+	* Ask about any potential discounts, promotions, or bundle deals.
+4. **Simple**: Obtain quotes from each vendor. 
+	* Review and compare the quotes based on price, features, and services.
+5. **Medium**: Schedule on-site consultations with the top two vendors. 
+	* Discuss our office layout, furniture needs, and any specific design requests.
+	* Evaluate the professionalism and expertise of the vendors.
+6. **Complex**: Prepare a comprehensive comparison report for the executive team. 
+	* Summarize the findings from the vendor research, including prices, features, and services.
+	* Make recommendations for the best vendor based on our specific needs and budget.
+7. **Simple**: Present the report to the executive team and obtain approval for the final vendor selection.
+	* Ensure everyone is aligned with the chosen vendor and the decision-making process.",5,5,4,5,"This plan clearly outlines the steps required to research vendors and compare prices, demonstrating a comprehensive and actionable approach to fulfilling the client request."
+2026-06-05T09:54:19.617447,v2,Set up a recurring 1:1 with my new direct report starting next Monday,"**Goal:** Set up and schedule recurring 1:1 meetings with the new direct report, commencing next Monday.
+
+**Prerequisites:**
+
+- The direct report's available time frame for the 1:1 meetings
+- The preferred frequency for the recurring meetings (e.g., weekly, bi-weekly, monthly)
+- Any specific dates or deadlines related to the direct report's start date or project timelines
+- The executive assistant's office hours and availability
+
+**Task Steps:**
+
+1. Schedule a meeting with the direct report for next Monday to finalize meeting details.
+	* Complexity flag: [complex] (requires communication with the direct report and potential adjustments to their start time)
+2. Confirm the direct report's available time frame for 1:1 meetings by sending a quick survey or calendar invite.
+	* Complexity flag: [simple]
+3. Based on the direct report's availability and the executive assistant's workload, determine the ideal frequency for the recurring meetings.
+	* Complexity flag: [medium]
+4. Create a recurring calendar event in the executive assistant's calendar for the selected frequency, ensuring the direct report's involvement and proper notification.
+	* Complexity flag: [medium]
+5. Send a notification to the direct report about the scheduled recurring 1:1 meeting, including any necessary details (day, time, location).
+	* Complexity flag: [simple]
+6. Schedule the first 1:1 meeting (already confirmed for next Monday) and add it to both the executive assistant's and the direct report's calendar.
+	* Complexity flag: [complex] (ensures accurate representation of the direct report's schedule)",5,5,5,5,"This comprehensive plan effectively breaks down the task into manageable steps, ensuring all necessary details are addressed and that the direct report is properly notified, with clear actions that can be executed immediately."
+2026-06-05T09:54:21.727022,v2,Clear my inbox and flag anything urgent for my attention,"**Goal:** Clear the inbox by categorizing and prioritizing emails, flagging urgent ones for immediate attention.
+
+**Prerequisites:** 
+
+- Access to the email account
+- Knowledge of company policies for urgent emails
+- Understanding of personal priorities and tasks
+
+**Task Steps:**
+
+1. Log in to the email account and navigate to the inbox. [simple]
+2. Set aside non-essential or promotional emails (e.g., newsletters, spam) in a designated folder. [medium]
+3. Sort emails by date received or priority (if supported) to facilitate a systematic review. [simple]
+4. Identify emails that require immediate attention and categorize them as ""Urgent"" based on company policies, personal priorities, or time-sensitive tasks. [medium]
+5. Flag urgent emails for easy visibility and add a reminder or due date if applicable. [simple]
+6. Review all flagged ""Urgent"" emails and respond or take action accordingly. [medium]
+7. For remaining emails, apply the Eisenhower Matrix:
+   a. **Urgent & Important**: Flag for immediate attention and consider scheduling a response within a specific time frame (e.g., ""Respond by the end of the day"").
+   b. **Not Urgent & Important**: Schedule tasks or set reminders in a calendar to ensure timely completion.
+   c. **Not Urgent & Not Important**: Use email filters or labels to archive and minimize visibility.
+8. Delete or archive emails with no relevance to work or tasks, following data retention policies. [simple]
+9. Verify the inbox is cleared and only includes flagged urgent emails, categorized emails for review, and non-essential or promotional emails set aside. [medium]
+
+**Complexity flags:**
+
+- Step 4: Medium (requires critical thinking and company knowledge)
+- Step 6: Medium (requires decisive action and communication skills)
+- Step 7b: Medium (requires organization and prioritization skills)
+- Step 9: Medium (requires thorough verification and quality control)",4,5,4,4,"The task plan thoroughly addresses all necessary steps to clear the inbox and flag urgent emails for immediate attention, but some steps could benefit from additional clarity and specificity to ensure seamless execution."
+2026-06-05T09:54:23.059821,v2,Prepare a brief agenda for tomorrow's board meeting,"**Goal:** Create a concise, detailed agenda for the board meeting tomorrow.
+
+**Prerequisites:**
+
+- Review the meeting invitation and confirm the start time and duration.
+- Check the meeting's purpose and any relevant supporting documents.
+- Obtain the list of attending board members and any special guests.
+
+**Task Steps:**
+
+1. Review meeting objective and key topics (15 minutes)
+  - [Simple]
+
+2. Gather supporting documents and materials:
+  - Collect and organize all relevant documents, reports, and presentation materials.
+  - Verify that documents are up-to-date and easily accessible during the meeting.
+  - [Medium]
+
+3. Create an agenda outline with set times for each topic:
+  - Divide the meeting into sections, allocating equal time for each agenda item.
+  - Consider allowing time for board introductions, Q&A, and general discussion.
+  - [Medium]
+
+4. Finalize the agenda with specific meeting details:
+  - Include the meeting date, start time, end time, location, and contact information.
+  - Add a 'next steps' or 'action items' section for each agenda item, if necessary.
+  - [Simple]
+
+5. Double-check and share the agenda with the meeting lead and necessary stakeholders:
+  - Confirm that attendees have received the agenda in advance.
+  - Ensure the meeting lead is aware of the agenda and any necessary adjustments.
+  - [Simple]
+
+**Complexity flag: Medium to Medium-High overall complexity, requiring some organization and planning but relatively straightforward tasks.**",5,5,5,4,"This task plan provides clear, step-by-step instructions for preparing a detailed agenda, covering all necessary steps and details, but could be slightly improved by addressing potential unforeseen complexities."
+2026-06-05T09:54:33.492225,v2,Find a restaurant for a client dinner for 6 people in downtown NYC on Friday,"**Goal:** Book a restaurant in downtown NYC that can accommodate 6 guests for dinner on a Friday evening.
+
+**Prerequisites:**
+
+- Client's budget for the dinner (approximately $50-$200 per person)
+- Client's preferred cuisine (e.g. Italian, seafood, etc.)
+- Any specific dates or time preferences (e.g. early bird special, etc.)
+- Availability of the client for making menu and wine choices
+
+**Task Steps:**
+
+1. **Determine preferred cuisine** [medium]
+    - Research top-rated restaurants in downtown NYC, focusing on the client's preferred cuisine.
+    - Create a list of 3-5 options that fit this criterion.
+2. **Check availability and price** [medium]
+    - Visit websites of the shortlisted restaurants to confirm availability for a group of 6 on Friday evening.
+    - Verify prices, including drinks and gratuity, and create a comparison chart.
+3. **Research menus and wine lists** [complex]
+    - Visit the websites of the shortlisted restaurants to review menus and wine lists.
+    - Create a selection of dishes and wines that the client might enjoy.
+4. **Make a reservation** [simple]
+    - Call the restaurants or use online reservation services to secure a table for 6 on Friday evening.
+    - Confirm all the details, including time, date, and seating arrangement.
+5. **Confirm reservation and details with client** [simple]
+    - Send a confirmation email or message to the client with the reservation details, including restaurant name, address, and estimated price range.
+    - Ask the client to review and approve the selection before finalizing the dinner plans.
+
+**Recommendation:** Be prepared to adapt the plan based on the client's response to the initial suggestions.",5,5,4,5,"This task plan effectively outlines the steps needed to book a restaurant in downtown NYC for a client dinner, but its actionability could be improved by providing more specific resources or tools for the assistant to use in each step."
+2026-06-05T09:54:46.712750,v2,Renew my passport and check if I need a visa for my trip to Japan in August,"**Goal:** Renew my passport and obtain travel clearance for a trip to Japan in August.
+
+**Prerequisites:**
+
+- Gather required documents: 
+  - Current passport (if not expired or damaged)
+  - Completed passport renewal application form (obtain from official government website or passport office)
+  - Government-issued ID (driver's license, state ID, etc.)
+  - Proof of citizenship (birth certificate, naturalization certificate, etc.)
+  - Recent passport-sized photo
+  - Payment method for application fee
+- Research travel requirements for Japan:
+  - Destination (Japan)
+  - Travel dates (August)
+  - Purpose of visit (tourism, business, etc.)
+  - Nationality (to determine if a visa is required)
+
+**Task Steps:**
+
+1. **Determine the passport renewal application process**: 
+    - Visit the official government website or local passport office to understand the application process and required documents.
+    [complex]
+2. **Gather required documents**: Collect all necessary documents, such as the current passport, ID, proof of citizenship, and recent photo.
+    [simple]
+3. **Fill out the passport application form**: Complete the application form accurately and sign it.
+    [medium]
+4. **Submit the passport application**: Mail the application and supporting documents to the passport office or submit it in person.
+    [complex]
+5. **Track the passport application**: Monitor the status of the passport application online or by contacting the passport office.
+    [simple]
+6. **Research visa requirements for Japan**: Check the Japanese government's official website or consult with the Japanese embassy/consulate to determine if a visa is required.
+    [medium]
+7. **Apply for a Japanese visa (if necessary)**: Complete the visa application form and submit it with required documents to the Japanese embassy or consulate.
+    [complex]
+
+**Additional recommendations:**
+
+- Make copies of all submitted documents and keep them for personal records.
+- Consider expedited processing options to receive the passport more quickly.
+- Verify the travel requirements and visa application process for Japan, as they may change over time.",4,5,4,4,"The task plan is thorough and well-structured, but some steps require complex actions and may not provide exact instructions to execute immediately."
+2026-06-05T09:54:59.818634,v2,Compile all receipts from last month's travel and submit for reimbursement,"**Goal**: Compile all receipts from last month's travel and submit them for reimbursement by the end of the week.
+
+**Prerequisites**: 
+- Identify the employee(s) who traveled last month.
+- Gather their travel dates, destination(s), and any relevant company credit card statement information.
+- Review last month's calendar to confirm any company-sponsored events that may have involved expenses.
+
+**Task Steps**:
+
+1. **[simple]** Request travel expense reports from the employee(s) who traveled last month via email or company intranet within the next 24 hours.
+2. **[medium]** Review the reports for completeness, accuracy, and adherence to company expense policy within the next 48 hours.
+3. **[simple]** Gather all receipts from the reports along with any additional supporting documentation (e.g., flight boarding passes, hotel reservation confirmations).
+4. **[medium]** Organize receipts in chronological order (by date) and categorize by expense type (e.g., meals, transportation, lodging) using company-approved expense categorization.
+5. **[simple]** Create a digital copy of the receipts using a scanner or mobile app, and save them to the company's designated cloud storage.
+6. **[medium]** Prepare the reimbursement request document with required company fields (employee name, business purpose, travel dates, expense item, amount) using the company-approved template and submit it for approval by the end of the week.
+
+**Timeline**:
+- Day 1: Request travel expense reports
+- Day 2-3: Review expense reports, gather receipts, and organize them
+- Day 4-5: Create digital copies and prepare the reimbursement request document
+- End of Day 5: Submit the reimbursement request for approval",5,5,4,5,"The task plan is clear, comprehensive, and actionable, providing a well-structured timeline and detailed steps for submission by the end of the week."

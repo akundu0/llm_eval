@@ -1,0 +1,109 @@
+timestamp,prompt_variant,request,task_plan,clarity,completeness,actionability,overall,reasoning
+2026-06-05T09:52:28.788343,v1,Schedule a team meeting for next week to discuss Q3 planning,"1. Send meeting invitation to all relevant team members via email or the organizational calendar, using the following information:
+   - Meeting topic: Q3 Planning Discussion
+   - Meeting date: Next week
+   - Meeting time: To be determined
+   - Meeting duration: 60 minutes
+   - Meeting location: [Insert location or virtual meeting link]
+
+2. Research potential meeting dates and times for next week by consulting the team's shared calendar and coordinating with key team members.
+
+3. Schedule a 60-minute block of uninterrupted time with the team lead or key stakeholders to finalize the meeting details.
+
+4. Send a final meeting invitation to the team with the meeting details and any necessary preparation information, such as an agenda or background materials, at least 48 hours prior to the meeting.
+
+5. Confirm the meeting schedule by setting reminders for the team and the attendees at least 24 hours before the meeting.
+
+6. Prepare a draft meeting agenda outlining the Q3 planning discussion, including key topics and action items, to be reviewed and finalized with the team lead or key stakeholders.
+
+7. Test the virtual meeting software or ensure the physical meeting space is set up and ready for the discussion, prior to the meeting.",5,5,5,5,This task plan provides a comprehensive and detailed list of well-defined steps that an assistant can easily follow to schedule a team meeting for next week.
+2026-06-05T09:52:30.118209,v1,Book a flight and hotel for my trip to San Francisco on June 15th,"1. Check flight availability and prices on various booking websites (e.g., Expedia, Kayak, Skyscanner) to compare rates and schedules.
+2. Note down the best flights and their corresponding prices, considering factors like departure city, travel duration, and layovers.
+3. Create a list of potential flight options.
+4. Verify travel dates and destination with the client to confirm the trip details.
+5. Open a flight booking platform (e.g., Expedia, American Airlines website) and sign in to the client's account or create a new one.
+6. Input the client's travel details (passport information may be required) and search for the chosen flights.
+7. Select the preferred flight and add it to the cart.
+8. Proceed to the payment page and complete the booking process.
+9. Obtain and note down the flight confirmation number.
+10. Begin searching for hotel options in San Francisco using hotel booking websites (e.g., Booking.com, Hotels.com).
+11. Filter hotels based on the client's preferences (e.g., location, budget, amenities).
+12. Create a list of potential hotels and their prices.
+13. Verify the hotels' availability for the given dates (June 15th) and note down the confirmation details.
+14. Choose a suitable hotel and add it to the booking cart.
+15. Complete the hotel booking process and obtain a reservation confirmation number.
+16. Send the client confirmation emails for both the flight and hotel bookings, including the respective confirmation numbers.
+17. Save a copy of the emails and the client's booking details for future reference.",5,5,5,5,"The task plan thoroughly addresses all necessary steps to book a flight and hotel, presenting a clear, actionable roadmap for execution."
+2026-06-05T09:52:30.924855,v1,Send a follow-up email to the investors I met at last week's conference,"1. Retrieve the list of investor contacts gathered at last week's conference from the conference materials or meeting notes.
+2. Open the email client and create a new email template or compose a follow-up email using the investor's name, title, and company name.
+3. Draft a personalized subject line mentioning the conference and the purpose of the follow-up email (e.g., ""Following up on our discussion at the [Conference Name]"").
+4. Write a brief, yet informative email body, recalling the meeting and reiterating the key points or next steps discussed. 
+5. Attach any relevant materials, such as a presentation or sales sheet, if necessary.
+6. Proofread the email for accuracy, grammar, and punctuation before sending.
+7. Send the follow-up email to each investor on the list.
+8. Document the email's send date and the investor's response (if any) for future reference.",5,5,5,5,"This task plan is extremely clear, comprehensive, and actionable, making it highly effective for an executive assistant to fulfill the request."
+2026-06-05T09:52:32.158186,v1,Research three potential vendors for our new office furniture and compare prices,"1. Identify keywords for the new office furniture such as type (e.g. desks, chairs), material (e.g. wood, metal), and any specific features (e.g. ergonomic, sustainable).
+2. Look up online directories or marketplaces for office furniture vendors (e.g. OfficeDepot, Wayfair, Craigslist).
+3. Create a spreadsheet to track vendor information, including vendor name, contact details, product offerings, price ranges, and any notable features.
+4. Search for three potential vendors with a strong online presence and a reputation for quality products.
+5. Visit the websites of the identified vendors to gather product information, pricing, and any promotions or discounts.
+6. Contact the vendors via phone or email to request a quote and inquire about any additional costs (e.g. delivery, installation).
+7. Ask vendors about their warranty and return policies in case the furniture does not meet expectations.
+8. Take notes on the pros and cons of each vendor during the research process.
+9. Compare the prices and features offered by the three vendors and make a recommendation based on the findings.
+10. Prepare a brief report summarizing the vendor research and recommendations for management's review.",5,5,4,5,"This task plan is well-structured, comprehensive, and directly addresses the client's request, with the only drawback being that steps 6 and 7 could potentially be condensed into a single step."
+2026-06-05T09:52:33.047582,v1,Set up a recurring 1:1 with my new direct report starting next Monday,"1. Reach out to the new direct report via email or calendar invite on Friday to inform them of the 1:1 meeting and propose a few time slots for next Monday (e.g., 8-10 AM, 2-4 PM).
+2. Schedule a recurring 1:1 meeting in the company calendar for every other week, starting from next Monday, using a title that includes the direct report's name and the meeting purpose (e.g., ""Weekly Check-ins with John - Status Update"").
+3. Send a follow-up email to the direct report on Monday morning to reconfirm their availability for the proposed time slots.
+4. Set up a note or reminder in the company's project management tool (e.g., Trello, Asana) to track and manage the direct report's tasks, goals, and progress during the 1:1 meetings.
+5. Inform the direct report's manager of the 1:1 schedule and provide them with a regular update on the direct report's progress during the meetings.
+6. Document the discussion points, action items, and feedback from the first 1:1 meeting in the direct report's personnel file or a designated note-taking tool (e.g., Evernote).",5,5,5,5,"This task plan is comprehensive, well-written, and provides specific instructions that can be executed immediately, ensuring a seamless setup of the recurring 1:1 meeting with the new direct report."
+2026-06-05T09:52:34.132062,v1,Clear my inbox and flag anything urgent for my attention,"1. Log in to the email client used by the client (e.g. Gmail, Outlook).
+2. Check the spam or junk folder for any emails that may have accidentally been marked as spam.
+3. Sort the inbox by date, with the newest emails first.
+4. Scan the first 10-15 emails for any that require immediate attention (e.g. deadlines, important updates).
+5. Use the flagging feature to highlight any urgent emails.
+6. Create a new folder labeled 'Urgent' and move any flagged emails to this folder.
+7. Delete any unnecessary emails that are no longer relevant or have been previously addressed.
+8. Move any non-urgent emails to a designated folder (e.g. 'Non-Urgent,' 'Archived').
+9. Update the email client's filter settings to automatically forward or move emails from specific senders to their designated folders.
+10. Confirm that the inbox is clear and only contains urgent emails in the 'Urgent' folder.
+11. Report back to the client on the status of their inbox and any urgent emails that were flagged.",5,5,5,5,"The task plan is clear, thorough, and provides specific steps that an executive assistant can follow to fulfill the client's request."
+2026-06-05T09:52:35.149811,v1,Prepare a brief agenda for tomorrow's board meeting,"1. Verify the board members' availability and send reminders for the meeting if necessary.
+2. Confirm the meeting room, date, and time with facilities management.
+3. Request a final agenda update from the CEO/presentation lead by 5 PM today.
+4. Prepare a meeting invite (with updated agenda) and share it via email with all board members by 3 PM tomorrow.
+5. Review the agenda for accuracy and consistency before sending the invite.
+6. Coordinate any necessary audio/visual equipment setup with facilities.
+7. Set up a backup power source for laptops and other devices in case of a power outage.",5,5,4,5,"The task plan is well-structured, covers all necessary steps, and would help a busy executive prepare for tomorrow's board meeting, with clear calls to action minus setting up backup power."
+2026-06-05T09:52:40.231004,v1,Find a restaurant for a client dinner for 6 people in downtown NYC on Friday,"1. Look up available dinner reservations for Friday in downtown NYC using the OpenTable API.
+2. Search for restaurants that can accommodate a group of 6 guests using Yelp or TripAdvisor.
+3. Check reservation availability and prices at the following popular downtown NYC restaurants:
+   - Carbone
+   - Peter Luger Steak House
+   - The Dead Rabbit
+   - L'Artusi
+4. Filter search results by rating, cuisine, and available seating to create a shortlist of suitable options.
+5. Contact the selected restaurants to confirm availability and provide additional details (e.g., client preferences).
+6. Book a reservation at the chosen restaurant and provide the client with a confirmation email or text message.
+7. Confirm the reservation details with the restaurant 24 hours prior to the event.",5,5,5,5,"This task plan effectively and thoroughly addresses all necessary steps to find a suitable restaurant for a client dinner in downtown NYC, ensuring a smooth and successful event."
+2026-06-05T09:52:54.432314,v1,Renew my passport and check if I need a visa for my trip to Japan in August,"1. Schedule an appointment with the Regional Passport Agency to submit the application for a new passport on their official website.
+2. Check the government's official website for the list of required documents for a U.S. passport renewal: valid identification, proof of citizenship, and photocopies of required documents.
+3. Gather all required documents and ensure that the application is complete and signed.
+4. Visit the Regional Passport Agency with all the required documents and submit the application.
+5. Check the estimated processing time for a passport renewal on the U.S. Department of State's website and plan accordingly to receive the new passport by the trip date.
+6. Verify your travel dates and destination (Japan) on the Japanese government's official entry requirements website (visas-immigration.mofa.go.jp) to determine if a visa is required.
+7. Check if a visa is required for U.S. citizens traveling to Japan in August ( typically the requirements stay the same yearly for U.S citizens) on the official Government of Japan's website.
+8. If a visa is required, fill out the Japanese E-Visa application on the government's online portal and upload supporting documents, or contact the Japanese embassy or consulate to initiate the application process.
+9. Pay all applicable fees for the passport renewal and visa application (if applicable) and follow up to ensure that they are processed in a timely manner.
+10. Schedule a review for a week after submitting the passport application to ensure the new passport has arrived.",5,5,5,5,"This task plan provides a clear, detailed, and comprehensive step-by-step guide for renewing a passport and checking visa requirements, making it highly actionable and useful for a busy executive."
+2026-06-05T09:52:59.450287,v1,Compile all receipts from last month's travel and submit for reimbursement,"1. Send email to employees who traveled last month, requesting they send in all receipts related to the trip by the end of the day today.
+2. Verify the travel policy and reimbursement rates with the accounting department.
+3. Create a spreadsheet or document to track and organize the receipts received from employees.
+4. Gather and scan or photograph receipts that have been mailed in or turned in.
+5. Enter all receipts into the company's expense tracking system, including date, category, amount, and description.
+6. Calculate the total amount of expenses eligible for reimbursement.
+7. Prepare and submit an expense report for reimbursement, attaching a copy of the spreadsheet or document from step 3.
+8. Forward the expense report to the accounting department for review and approval.
+9. Follow up with employees if any receipts are missing or if additional information is required.
+10. Once approved, ensure the reimbursement is processed and paid to the employees.",4,5,5,4,"This comprehensive plan clearly outlines each step required to fulfill the client's request, including communicating with employees, gathering and tracking receipts, and submitting the expense report. However, some steps could be more concise."
