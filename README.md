@@ -23,7 +23,8 @@ task-eval/
 ```
 
 ---
-
+<details>
+  <summary><h2>How to Setup and Run the Pipeline</h2></summary>
 ## Setup
 
 **1. Get a free Groq API key**
@@ -50,6 +51,9 @@ python analyze.py
 ```
 
 Results are saved as CSVs in `results/`.
+
+  
+</details>
 
 ---
 
